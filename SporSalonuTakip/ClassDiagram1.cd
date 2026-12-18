@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="SporSalonuTakip.Varliklar.Antrenor">
+    <Position X="9" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAEAAAAAA=</HashCode>
+      <FileName>Varliklar\Antrenor.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SporSalonuTakip.Varliklar.Gorev">
+    <Position X="2.75" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABAAAAAAAAAAAEAAAAAAAEAAQAAAAAAAAAAIAAAAA=</HashCode>
+      <FileName>Varliklar\Gorev.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SporSalonuTakip.Varliklar.Kullanici">
+    <Position X="7.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIIAAAAAAAAAAQFAAAAAAAAAAAAAAgAACAgAAAAQAAA=</HashCode>
+      <FileName>Varliklar\Kullanici.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SporSalonuTakip.Varliklar.Uye">
+    <Position X="5.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAYAAIAAAgAAAYBAAAQAABAABJAEAAACAAAAABAACAA=</HashCode>
+      <FileName>Varliklar\Uye.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Gorevler" />
+    </ShowAsCollectionAssociation>
+    <Lollipop Position="0.202" />
+  </Class>
+  <Class Name="SporSalonuTakip.Veri.SistemVeritabani">
+    <Position X="0.5" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QBAAIAAAAAAACAAEAAAQAAAAMAAAAgAAAQAAAAAAAAA=</HashCode>
+      <FileName>Veri\SistemVeritabani.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="SporSalonuTakip.Varliklar.IGorevYonetimi">
+    <Position X="2.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAABAAAAA=</HashCode>
+      <FileName>Varliklar\IGorevYonetimi.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
